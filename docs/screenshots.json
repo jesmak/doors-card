@@ -1,0 +1,721 @@
+{
+    "clock": "2026-11-19T20:15:00+02:00",
+    "states": {
+        "binary_sensor.front_door": {
+            "state": "off",
+            "attributes": {
+                "friendly_name": "Front door",
+                "device_class": "door"
+            },
+            "last_changed": "2026-11-19T17:10:00+02:00"
+        },
+        "lock.front_door": {
+            "state": "locked",
+            "attributes": {
+                "friendly_name": "Front door"
+            },
+            "last_changed": "2026-11-19T17:45:00+02:00"
+        },
+        "binary_sensor.side_door": {
+            "state": "off",
+            "attributes": {
+                "friendly_name": "Side door",
+                "device_class": "door"
+            },
+            "last_changed": "2026-11-19T16:12:00+02:00"
+        },
+        "lock.side_door": {
+            "state": "locked",
+            "attributes": {
+                "friendly_name": "Side door"
+            },
+            "last_changed": "2026-11-19T17:45:00+02:00"
+        },
+        "binary_sensor.back_door": {
+            "state": "off",
+            "attributes": {
+                "friendly_name": "Back door",
+                "device_class": "door"
+            },
+            "last_changed": "2026-11-19T18:41:00+02:00"
+        },
+        "cover.garage_door": {
+            "state": "closed",
+            "attributes": {
+                "friendly_name": "Garage",
+                "device_class": "garage"
+            },
+            "last_changed": "2026-11-19T15:18:00+02:00"
+        },
+        "lock.shed": {
+            "state": "locked",
+            "attributes": {
+                "friendly_name": "Shed"
+            },
+            "last_changed": "2026-11-19T14:20:00+02:00"
+        },
+        "binary_sensor.gate": {
+            "state": "off",
+            "attributes": {
+                "friendly_name": "Gate",
+                "device_class": "door"
+            },
+            "last_changed": "2026-11-19T15:13:00+02:00"
+        },
+        "sensor.front_door_battery": {
+            "state": "64",
+            "attributes": {
+                "friendly_name": "Front door battery",
+                "unit_of_measurement": "%",
+                "device_class": "battery"
+            }
+        },
+        "input_boolean.keep_doors_locked": {
+            "state": "on",
+            "attributes": {
+                "friendly_name": "Keep the doors locked"
+            },
+            "last_changed": "2026-11-19T17:44:00+02:00"
+        },
+        "zone.home": {
+            "state": "2",
+            "attributes": {
+                "friendly_name": "Home"
+            }
+        }
+    },
+    "commands": {
+        "history/history_during_period": [
+            {
+                "with": {
+                    "entity_ids": [
+                        "binary_sensor.front_door",
+                        "lock.front_door",
+                        "binary_sensor.side_door",
+                        "lock.side_door",
+                        "binary_sensor.back_door",
+                        "cover.garage_door",
+                        "lock.shed",
+                        "binary_sensor.gate"
+                    ]
+                },
+                "result": {
+                    "binary_sensor.front_door": [
+                        {
+                            "s": "off",
+                            "lu": 1795017600.0
+                        },
+                        {
+                            "s": "on",
+                            "lu": 1795030800.0
+                        },
+                        {
+                            "s": "off",
+                            "lu": 1795031040.0
+                        },
+                        {
+                            "s": "on",
+                            "lu": 1795066320.0
+                        },
+                        {
+                            "s": "off",
+                            "lu": 1795066500.0
+                        },
+                        {
+                            "s": "on",
+                            "lu": 1795068300.0
+                        },
+                        {
+                            "s": "off",
+                            "lu": 1795068420.0
+                        },
+                        {
+                            "s": "on",
+                            "lu": 1795094400.0
+                        },
+                        {
+                            "s": "off",
+                            "lu": 1795094580.0
+                        },
+                        {
+                            "s": "on",
+                            "lu": 1795100520.0
+                        },
+                        {
+                            "s": "off",
+                            "lu": 1795101000.0
+                        }
+                    ],
+                    "lock.front_door": [
+                        {
+                            "s": "unlocked",
+                            "lu": 1795017600.0
+                        },
+                        {
+                            "s": "locked",
+                            "lu": 1795033800.0
+                        },
+                        {
+                            "s": "unlocked",
+                            "lu": 1795066260.0
+                        },
+                        {
+                            "s": "locked",
+                            "lu": 1795068480.0
+                        },
+                        {
+                            "s": "unlocked",
+                            "lu": 1795094340.0
+                        },
+                        {
+                            "s": "locked",
+                            "lu": 1795103100.0
+                        }
+                    ],
+                    "binary_sensor.side_door": [
+                        {
+                            "s": "off",
+                            "lu": 1795017600.0
+                        },
+                        {
+                            "s": "on",
+                            "lu": 1795066800.0
+                        },
+                        {
+                            "s": "off",
+                            "lu": 1795066920.0
+                        },
+                        {
+                            "s": "on",
+                            "lu": 1795097100.0
+                        },
+                        {
+                            "s": "off",
+                            "lu": 1795097520.0
+                        }
+                    ],
+                    "lock.side_door": [
+                        {
+                            "s": "unlocked",
+                            "lu": 1795017600.0
+                        },
+                        {
+                            "s": "locked",
+                            "lu": 1795033800.0
+                        },
+                        {
+                            "s": "unlocked",
+                            "lu": 1795066740.0
+                        },
+                        {
+                            "s": "locked",
+                            "lu": 1795066980.0
+                        },
+                        {
+                            "s": "unlocked",
+                            "lu": 1795097040.0
+                        },
+                        {
+                            "s": "locked",
+                            "lu": 1795103100.0
+                        }
+                    ],
+                    "binary_sensor.back_door": [
+                        {
+                            "s": "off",
+                            "lu": 1795017600.0
+                        },
+                        {
+                            "s": "on",
+                            "lu": 1795027800.0
+                        },
+                        {
+                            "s": "off",
+                            "lu": 1795028280.0
+                        },
+                        {
+                            "s": "on",
+                            "lu": 1795083000.0
+                        },
+                        {
+                            "s": "off",
+                            "lu": 1795083900.0
+                        },
+                        {
+                            "s": "on",
+                            "lu": 1795105800.0
+                        },
+                        {
+                            "s": "off",
+                            "lu": 1795106460.0
+                        }
+                    ],
+                    "cover.garage_door": [
+                        {
+                            "s": "closed",
+                            "lu": 1795017600.0
+                        },
+                        {
+                            "s": "open",
+                            "lu": 1795068540.0
+                        },
+                        {
+                            "s": "closed",
+                            "lu": 1795068780.0
+                        },
+                        {
+                            "s": "open",
+                            "lu": 1795093860.0
+                        },
+                        {
+                            "s": "closed",
+                            "lu": 1795094280.0
+                        },
+                        {
+                            "s": "open",
+                            "lu": 1795109580.0
+                        }
+                    ],
+                    "lock.shed": [
+                        {
+                            "s": "locked",
+                            "lu": 1795017600.0
+                        },
+                        {
+                            "s": "unlocked",
+                            "lu": 1795086300.0
+                        },
+                        {
+                            "s": "locked",
+                            "lu": 1795090800.0
+                        }
+                    ],
+                    "binary_sensor.gate": [
+                        {
+                            "s": "off",
+                            "lu": 1795017600.0
+                        },
+                        {
+                            "s": "on",
+                            "lu": 1795068720.0
+                        },
+                        {
+                            "s": "off",
+                            "lu": 1795068900.0
+                        },
+                        {
+                            "s": "on",
+                            "lu": 1795093680.0
+                        },
+                        {
+                            "s": "off",
+                            "lu": 1795093980.0
+                        }
+                    ]
+                }
+            },
+            {
+                "with": {
+                    "entity_ids": ["lock.front_door", "lock.side_door", "lock.shed"]
+                },
+                "result": {
+                    "lock.front_door": [
+                        {
+                            "s": "unlocked",
+                            "lu": 1795017600.0
+                        },
+                        {
+                            "s": "locked",
+                            "lu": 1795033800.0
+                        },
+                        {
+                            "s": "unlocked",
+                            "lu": 1795066260.0
+                        },
+                        {
+                            "s": "locked",
+                            "lu": 1795068480.0
+                        },
+                        {
+                            "s": "unlocked",
+                            "lu": 1795094340.0
+                        },
+                        {
+                            "s": "locked",
+                            "lu": 1795103100.0
+                        }
+                    ],
+                    "lock.side_door": [
+                        {
+                            "s": "unlocked",
+                            "lu": 1795017600.0
+                        },
+                        {
+                            "s": "locked",
+                            "lu": 1795033800.0
+                        },
+                        {
+                            "s": "unlocked",
+                            "lu": 1795066740.0
+                        },
+                        {
+                            "s": "locked",
+                            "lu": 1795066980.0
+                        },
+                        {
+                            "s": "unlocked",
+                            "lu": 1795097040.0
+                        },
+                        {
+                            "s": "locked",
+                            "lu": 1795103100.0
+                        },
+                        {
+                            "s": "unlocked",
+                            "lu": 1795110600.0
+                        }
+                    ],
+                    "lock.shed": [
+                        {
+                            "s": "locked",
+                            "lu": 1795017600.0
+                        },
+                        {
+                            "s": "unlocked",
+                            "lu": 1795086300.0
+                        },
+                        {
+                            "s": "locked",
+                            "lu": 1795090800.0
+                        }
+                    ]
+                }
+            },
+            {
+                "result": {
+                    "binary_sensor.front_door": [
+                        {
+                            "s": "off",
+                            "lu": 1795017600.0
+                        },
+                        {
+                            "s": "on",
+                            "lu": 1795030800.0
+                        },
+                        {
+                            "s": "off",
+                            "lu": 1795031040.0
+                        },
+                        {
+                            "s": "on",
+                            "lu": 1795066320.0
+                        },
+                        {
+                            "s": "off",
+                            "lu": 1795066500.0
+                        },
+                        {
+                            "s": "on",
+                            "lu": 1795068300.0
+                        },
+                        {
+                            "s": "off",
+                            "lu": 1795068420.0
+                        },
+                        {
+                            "s": "on",
+                            "lu": 1795094400.0
+                        },
+                        {
+                            "s": "off",
+                            "lu": 1795094580.0
+                        },
+                        {
+                            "s": "on",
+                            "lu": 1795100520.0
+                        },
+                        {
+                            "s": "off",
+                            "lu": 1795101000.0
+                        }
+                    ],
+                    "lock.front_door": [
+                        {
+                            "s": "unlocked",
+                            "lu": 1795017600.0
+                        },
+                        {
+                            "s": "locked",
+                            "lu": 1795033800.0
+                        },
+                        {
+                            "s": "unlocked",
+                            "lu": 1795066260.0
+                        },
+                        {
+                            "s": "locked",
+                            "lu": 1795068480.0
+                        },
+                        {
+                            "s": "unlocked",
+                            "lu": 1795094340.0
+                        },
+                        {
+                            "s": "locked",
+                            "lu": 1795103100.0
+                        }
+                    ],
+                    "binary_sensor.side_door": [
+                        {
+                            "s": "off",
+                            "lu": 1795017600.0
+                        },
+                        {
+                            "s": "on",
+                            "lu": 1795066800.0
+                        },
+                        {
+                            "s": "off",
+                            "lu": 1795066920.0
+                        },
+                        {
+                            "s": "on",
+                            "lu": 1795097100.0
+                        },
+                        {
+                            "s": "off",
+                            "lu": 1795097520.0
+                        }
+                    ],
+                    "lock.side_door": [
+                        {
+                            "s": "unlocked",
+                            "lu": 1795017600.0
+                        },
+                        {
+                            "s": "locked",
+                            "lu": 1795033800.0
+                        },
+                        {
+                            "s": "unlocked",
+                            "lu": 1795066740.0
+                        },
+                        {
+                            "s": "locked",
+                            "lu": 1795066980.0
+                        },
+                        {
+                            "s": "unlocked",
+                            "lu": 1795097040.0
+                        },
+                        {
+                            "s": "locked",
+                            "lu": 1795103100.0
+                        }
+                    ],
+                    "binary_sensor.back_door": [
+                        {
+                            "s": "off",
+                            "lu": 1795017600.0
+                        },
+                        {
+                            "s": "on",
+                            "lu": 1795027800.0
+                        },
+                        {
+                            "s": "off",
+                            "lu": 1795028280.0
+                        },
+                        {
+                            "s": "on",
+                            "lu": 1795083000.0
+                        },
+                        {
+                            "s": "off",
+                            "lu": 1795083900.0
+                        },
+                        {
+                            "s": "on",
+                            "lu": 1795105800.0
+                        },
+                        {
+                            "s": "off",
+                            "lu": 1795106460.0
+                        }
+                    ],
+                    "cover.garage_door": [
+                        {
+                            "s": "closed",
+                            "lu": 1795017600.0
+                        },
+                        {
+                            "s": "open",
+                            "lu": 1795068540.0
+                        },
+                        {
+                            "s": "closed",
+                            "lu": 1795068780.0
+                        },
+                        {
+                            "s": "open",
+                            "lu": 1795093860.0
+                        },
+                        {
+                            "s": "closed",
+                            "lu": 1795094280.0
+                        }
+                    ],
+                    "lock.shed": [
+                        {
+                            "s": "locked",
+                            "lu": 1795017600.0
+                        },
+                        {
+                            "s": "unlocked",
+                            "lu": 1795086300.0
+                        },
+                        {
+                            "s": "locked",
+                            "lu": 1795090800.0
+                        }
+                    ],
+                    "binary_sensor.gate": [
+                        {
+                            "s": "off",
+                            "lu": 1795017600.0
+                        },
+                        {
+                            "s": "on",
+                            "lu": 1795068720.0
+                        },
+                        {
+                            "s": "off",
+                            "lu": 1795068900.0
+                        },
+                        {
+                            "s": "on",
+                            "lu": 1795093680.0
+                        },
+                        {
+                            "s": "off",
+                            "lu": 1795093980.0
+                        }
+                    ]
+                }
+            }
+        ]
+    },
+    "shots": [
+        {
+            "name": "locked",
+            "width": 500,
+            "card": {
+                "type": "custom:doors-card",
+                "doors": [
+                    {
+                        "door": "binary_sensor.front_door",
+                        "lock": "lock.front_door",
+                        "battery": "sensor.front_door_battery",
+                        "name": "Front door"
+                    },
+                    {
+                        "door": "binary_sensor.side_door",
+                        "lock": "lock.side_door",
+                        "name": "Side door"
+                    },
+                    {
+                        "door": "binary_sensor.back_door",
+                        "name": "Back door"
+                    }
+                ],
+                "keep_locked": "input_boolean.keep_doors_locked",
+                "presence": "zone.home"
+            }
+        },
+        {
+            "name": "open",
+            "width": 500,
+            "card": {
+                "type": "custom:doors-card",
+                "doors": [
+                    {
+                        "door": "binary_sensor.front_door",
+                        "lock": "lock.front_door",
+                        "battery": "sensor.front_door_battery",
+                        "name": "Front door"
+                    },
+                    {
+                        "door": "binary_sensor.side_door",
+                        "lock": "lock.side_door",
+                        "name": "Side door"
+                    },
+                    {
+                        "door": "binary_sensor.back_door",
+                        "name": "Back door"
+                    },
+                    {
+                        "door": "cover.garage_door",
+                        "name": "Garage"
+                    },
+                    {
+                        "lock": "lock.shed",
+                        "name": "Shed"
+                    },
+                    {
+                        "door": "binary_sensor.gate",
+                        "name": "Gate"
+                    }
+                ],
+                "keep_locked": "input_boolean.keep_doors_locked",
+                "presence": "zone.home"
+            },
+            "states": {
+                "cover.garage_door": {
+                    "state": "open",
+                    "attributes": {
+                        "friendly_name": "Garage",
+                        "device_class": "garage"
+                    },
+                    "last_changed": "2026-11-19T19:33:00+02:00"
+                },
+                "zone.home": {
+                    "state": "0",
+                    "attributes": {
+                        "friendly_name": "Home"
+                    }
+                }
+            }
+        },
+        {
+            "name": "locks",
+            "width": 500,
+            "card": {
+                "type": "custom:doors-card",
+                "doors": [
+                    {
+                        "lock": "lock.front_door",
+                        "name": "Front door"
+                    },
+                    {
+                        "lock": "lock.side_door",
+                        "name": "Side door"
+                    },
+                    {
+                        "lock": "lock.shed",
+                        "name": "Shed"
+                    }
+                ],
+                "title": "Locks"
+            },
+            "states": {
+                "lock.side_door": {
+                    "state": "unlocked",
+                    "attributes": {
+                        "friendly_name": "Side door"
+                    },
+                    "last_changed": "2026-11-19T19:50:00+02:00"
+                }
+            }
+        }
+    ]
+}
